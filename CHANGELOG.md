@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Relicensed under Apache 2.0, new README and banner.
+
 ## 2.2.0
 - Three builds with the same four modes: **Normal**, **No Fog** and **Pure**.
 - Pure removes every visual-only change (no theoretical saving). No Fog removes all fog files.

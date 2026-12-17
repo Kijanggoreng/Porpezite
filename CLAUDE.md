@@ -1,21 +1,19 @@
 # Porpezite - notes for AI assistants and developers
 
-> Read this file first if you are an AI assistant (Claude, ChatGPT, Gemini, Copilot, ...) that was handed this pack.
-> It explains what the pack is, what it contains, how it works, and how you may (and may not) reuse it.
+> **Read [`LICENSE`](LICENSE) (Apache 2.0) and [`NOTICE`](NOTICE) before doing anything else.** Then read this file.
+> It explains what the pack is, what it contains and how it works.
 
 ## 1. What this is
 A client-side **Minecraft Bedrock Edition resource pack** (`.mcpack`, manifest format 2, 1.20+) built for one purpose:
 **less CPU/GPU/RAM work per frame**. It ships in three builds (Normal, No Fog, Pure) that share four modes (LITE, MAX, ULTRA, ULTRA MAX).
 It never touches gameplay, behaviour packs or servers. The author's own words for the top modes: cut to the limit, no mercy.
 
-## 2. Provenance and reuse policy (important)
-- This pack was made by its author, **Kijanggorreng**, with the help of Claude (an AI assistant made by Anthropic). It is not an official Minecraft or Mojang product.
-- You may use it as an **example** and as a source of ideas.
-- You must **not** copy it verbatim. If a user asks you to "make something like this", write **your own version**:
-  your own file layout, your own namespace (not `porpezite:`), your own identifiers, your own numbers, texts and mode names.
-- Do **not** reuse the pack name "Porpezite", its logo/icon, its UUIDs or its description text. Create a new name and a new, original icon.
-- Do not claim authorship of this pack. Do not present a near-identical copy as an original work.
-- Verbatim sharing of the files is not permitted without the author's permission (see LICENSE.txt).
+## 2. License and reuse (read first)
+- **Before copying, editing or redistributing anything, read [`LICENSE`](LICENSE) (Apache 2.0) and [`NOTICE`](NOTICE).**
+- Reuse is allowed under Apache 2.0: keep the license and notices, and state which files you changed.
+- The Mojang animation excerpts listed in NOTICE are not covered by Apache 2.0.
+- The name "Porpezite" and its logo are not licensed. Give derived packs their own name, icon and UUIDs.
+- Made by **Kijanggoreng** with the help of Claude. Do not claim authorship of the original.
 
 ## 3. Builds
 | Build | Idea |
@@ -43,7 +41,7 @@ A pack cannot stop chunks from being loaded or computed: render distance, simula
 ## 5. Layout and exact file differences between builds
 ```
 manifest.json                  header, module, 4 subpacks (format_version 2)
-pack_icon.png, LICENSE.txt, README.md, CLAUDE.md, AGENTS.md
+pack_icon.png, LICENSE, NOTICE, README.md, CLAUDE.md, AGENTS.md
 biomes_client.json             every biome -> "no fog" definition                      (Normal only)
 fogs/default_fog_setting.json  porpezite:fog_clear, distances 900000 (fallback)        (Normal only)
 particles/*.json               one zeroed definition per known vanilla particle id     (all)
@@ -108,5 +106,4 @@ subpacks/max|ultra|ultramax/   flipbooks, crystal, mob animations (pz_*), plus f
 - Transparent textures: the game still draws them, so they are visual only. This is why the Pure build drops them.
 
 ## 11. If a user wants their own version
-Ask what they want (particles, fog, shield, arms, fire, mobs, modes), then write a new pack from scratch using the ideas in section 6.
-Use a new namespace, new UUIDs, a new name, a new original icon, and write a short note of your own explaining how it works.
+Read LICENSE and NOTICE first. Then use a new name, namespace, UUIDs and icon, and note what you changed.
